@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "81756563086",
+    "project_id": "aprendizaje-ae47e",
+    "storage_bucket": "aprendizaje-ae47e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:81756563086:android:0862758b11464615bc0bdf",
+        "android_client_info": {
+          "package_name": "com.example.aprendizajelectura"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAckOiu0cltQ7tLJ2b7lD2PTxdgIDavfh0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
